@@ -1,0 +1,1 @@
+Here's the real wiki https://github.com/Just-Some-Bots/MusicBot/wiki
